@@ -1,4 +1,3 @@
-
 "use client";
 
 import React from 'react';
@@ -54,7 +53,7 @@ export function Navbar() {
             <div className="hidden md:flex items-center gap-1">
               {navItems.map((item) => (
                 <Link
-                  key={item.href}
+                  key={item.label}
                   href={item.href}
                   className="px-3 py-2 rounded-md text-sm font-medium hover:bg-white/10 transition-colors flex items-center gap-2"
                 >
@@ -118,7 +117,7 @@ export function Navbar() {
         <div className="md:hidden bg-primary/95 backdrop-blur-sm border-t border-white/10 p-4 space-y-2">
           {navItems.map((item) => (
             <Link
-              key={item.href}
+              key={item.label}
               href={item.href}
               className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-white/10"
               onClick={() => setIsMobileMenuOpen(false)}
