@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-1-1",
+      "description": "Modern office building exterior",
+      "imageUrl": "https://images.unsplash.com/photo-1703355685722-2996b01483be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb2Rlcm4lMjBvZmZpY2UlMjBidWlsZGluZ3xlbnwwfHx8fDE3NzEzMTUxMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern office building"
+    },
+    {
+      "id": "project-1-2",
+      "description": "Office building lobby",
+      "imageUrl": "https://images.unsplash.com/photo-1758194190679-198a77cba84f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBsb2JieSUyMGFyY2hpdGVjdHVyZXxlbnwwfHx8fDE3NzEzMjgyODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern lobby architecture"
+    },
+    {
+      "id": "project-2-1",
+      "description": "Residential complex aerial view",
+      "imageUrl": "https://images.unsplash.com/photo-1769185328739-0542fca0cc73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZXNpZGVudGlhbCUyMGNvbXBsZXglMjBidWlsZGluZ3xlbnwwfHx8fDE3NzEzMjgyODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "residential complex building"
+    },
+    {
+      "id": "project-3-1",
+      "description": "Industrial warehouse facility",
+      "imageUrl": "https://images.unsplash.com/photo-1768095522064-fc8a162e5da6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxpbmR1c3RyaWFsJTIwd2FyZWhvdXNlJTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzcxMzI4Mjg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "industrial warehouse exterior"
+    },
+    {
+      "id": "avatar-admin",
+      "description": "Professional profile picture",
+      "imageUrl": "https://images.unsplash.com/photo-1750741268857-7e44510f867d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzEzMjgyODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man portrait"
+    }
+  ]
 }
