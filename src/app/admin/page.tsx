@@ -35,6 +35,7 @@ import {
 import { Badge } from '@/components/ui/badge';
 import { useAuth } from '@/hooks/use-auth';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { cn } from '@/lib/utils';
 
 export default function AdminPage() {
   const { user: currentUser } = useAuth();
@@ -104,8 +105,7 @@ export default function AdminPage() {
                     <TableHead>Assigned Projects</TableHead>
                     <TableHead>Status</TableHead>
                     <TableHead className="text-right">Actions</TableHead>
-                  </TableRow>
-                </TableHeader>
+                  </TableHeader>
                 <TableBody>
                   {[
                     { id: 'u1', name: 'Super Admin', email: 'admin@projectlink.com', role: 'SUPER_ADMIN', projects: 'All', status: 'Active' },
