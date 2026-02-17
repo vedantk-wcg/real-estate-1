@@ -105,7 +105,8 @@ export default function AdminPage() {
                     <TableHead>Assigned Projects</TableHead>
                     <TableHead>Status</TableHead>
                     <TableHead className="text-right">Actions</TableHead>
-                  </TableHeader>
+                  </TableRow>
+                </TableHeader>
                 <TableBody>
                   {[
                     { id: 'u1', name: 'Super Admin', email: 'admin@projectlink.com', role: 'SUPER_ADMIN', projects: 'All', status: 'Active' },
